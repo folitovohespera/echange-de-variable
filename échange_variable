@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+    int m = 0;
+    int A = 0;
+    int B = 0;
+    scanf("%d%d", &A, &B);
+    m = A;
+    A = B;
+    B = m;
+    printf("on a finalement A = %d\n", A);
+    printf("et B = %d\n", B);
+}
